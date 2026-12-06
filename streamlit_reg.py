@@ -50,7 +50,7 @@ input_data=pd.concat([input_data.reset_index(drop=True),geo_encoded_df],axis=1)
 # Scale Data
 input_df_scaled=scaler.transform(input_data)
 
-#Prediction
+#Salary Prediction
 prediction=model.predict(input_df_scaled)
 prediction_prob=prediction[0][0]
 st.write(f'Predicted Estimated Salary :${prediction_prob:.2f}')
