@@ -240,3 +240,6 @@ tensorboard --logdir logs_reg/fit
 
 #### Streamlit Regression output
 ![Stream regression Output](image-3.png)
+
+### Process Flow diagram
+![Process Flow](image-4.png)
