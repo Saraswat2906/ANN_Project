@@ -169,8 +169,8 @@ ANN_Project/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/Saraswat2906/ANN_Project.git
-cd ANN_Project
+git clone https://github.com/Saraswat2906/bank-churn-ann.git
+cd bank-churn-ann
 ```
 
 2. Install dependencies:
